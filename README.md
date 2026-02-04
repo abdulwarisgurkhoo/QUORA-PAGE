@@ -1,4 +1,4 @@
-# QUORA-PAGE
+## QUORA-PAGE
 This project implements a complete set of RESTful services to manage the application's data.
 📝 Quora Clone - RESTful API Implementation
 A robust, community-driven Q&A platform built to demonstrate high-performance RESTful API architecture, CRUD operations, and Relational Data Modeling. This project replicates the core functionality of Quora, allowing users to share knowledge through structured questions and answers.
